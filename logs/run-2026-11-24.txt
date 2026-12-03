@@ -1,0 +1,17 @@
+[10:24:14.93] Starting scrape_ssc_notices.py
+Rows saved: 50
+departmental: 5
+admin: 1
+vacancy: 2
+advisory: 13
+admit_card: 6
+answer_key: 7
+result: 8
+candidate_process: 3
+recruitment: 3
+other: 2
+[10:24:45.90] Starting extract_jobs.py
+Title                                                        Start date   Last date    Review Pattern Status
+--------------------------------------------------------------------------------------------------------------
+
+Summary: 0 jobs upserted; 0 failed.
